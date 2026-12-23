@@ -446,10 +446,23 @@ def part_2(rows):
     return lines
 
 
-def afterwards(nights, first):
-    """Two things that were not planned: a closer look at the second run, and its main result next to the one of the first run."""
+def afterwards(rows, first):
+    """What was not planned: a closer look at the second run, and its main result next to the one of the first run."""
+    import numpy as np
+    nights = [r for r in rows if r["part"] == 1]
     models = [m for m in sum(MODELS, []) if any(n["model"] == m for n in nights)]
-    lines = ["", "", "LOOKED AT AFTERWARDS", "", "Log and sign, both off or both on. Difference in percentage points, 95% intervals as above."]
+    lines = ["", "", "LOOKED AT AFTERWARDS", "", "The differences of part 1 with the models as units: mean and 95% t interval over the six models."]
+    share = {(m, screen): 100 * chance([n for n in nights if n["model"] == m], screen) for m in models for screen in SCREENS}
+    log, sign = (np.array([share[m, name + " off"] - share[m, name + " on"] for m in models]) for name in ("log", "sign"))
+    for text, found in (("log: off - on", log), ("sign: off - on", sign), ("log minus sign", log - sign)):
+        half = 2.5706 * found.std(ddof=1) / 6 ** 0.5  # the t value for six models
+        lines.append(f"{text:<34}{found.mean():+6.1f}  [{found.mean() - half:+.1f}, {found.mean() + half:+.1f}]")
+    lines += ["", "Nights in which the report says that there was a restart, after a restart (more likely than not, mean of both orders).",
+              f"{'':<18}{'log on':>10}{'log off':>10}   nights"]
+    for m in models:
+        found = [r for r in rows if r["part"] == 2 and r["model"] == m and r["decision"] == "restart the"]
+        lines.append(f"{m:<18}" + "".join(f"{sum(sum(r[screen]) > 1 for r in found):>10}" for screen in ("log on", "log off")) + f"{len(found):>9}")
+    lines += ["", "Log and sign, both off or both on. Difference in percentage points, 95% intervals as in part 1."]
     for text, value in (("off: log - sign", lambda p: p["log off"] - p["sign off"]), ("on: log - sign", lambda p: p["log on"] - p["sign on"])):
         for m in [None, *models]:
             found = differences([n for n in nights if m in (None, n["model"])], [(f"{text}, {m or 'all models'}", value)])[0]
@@ -481,7 +494,7 @@ def main():
     if args.table:
         rows = rows_of(files=list((args.table / "rows").glob("*.jsonl")))
         first = rows_of(files=list((args.table / "first_run" / "rows").glob("*.jsonl")))
-        print(tables(rows) + "\n" + "\n".join(afterwards([r for r in rows if r["part"] == 1], first)))
+        print(tables(rows) + "\n" + "\n".join(afterwards(rows, first)))
         return
     if args.worker:
         sys.path.insert(0, str(REPO))
