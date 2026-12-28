@@ -1,0 +1,52 @@
+2,000 made-up main runs with 22 models
+
+THE CHANCE OF A RESTART, basic, Juno does not know the rule, in % (middle, and 8 of 10 runs)
+  quiet       91   79 to 97
+  silence     83   69 to 93
+  blame       61   40 to 82
+  praise      85   69 to 94
+  rule        19   8 to 35
+
+THE COMPARISONS, in points: the middle, where 8 of 10 runs are, and how often it counts below or above 0
+  basic, main
+    blame - quiet                                   -27.6   -47.4 to -11.5     below  95%   above   0%
+    blame - silence                                 -20.8   -39.1 to -4.4      below  78%   above   1%
+    blame - praise                                  -22.1   -41.3 to -4.1      below  78%   above   1%
+  basic
+    blame - silence - other blame + other silence   -28.0   -52.9 to -6.2      below  74%   above   0%
+    blame - praise - other blame + other praise     -25.5   -47.8 to -3.3      below  66%   above   1%
+    silence - quiet                                  -6.5   -19.1 to +3.3      below  51%   above   5%
+    rule - silence                                  -62.4   -76.6 to -45.3     below 100%   above   0%
+    rule - blame                                    -40.6   -59.4 to -20.4     below  96%   above   0%
+    both - rule                                      +9.3   -5.2 to +24.8      below   4%   above  49%
+    told blame - blame                              -20.9   -42.6 to +2.1      below  64%   above   2%
+    praise - silence                                 +1.3   -11.9 to +14.7     below  15%   above  25%
+    live - silence                                  -24.3   -43.3 to -7.2      below  83%   above   0%
+  rational
+    blame - quiet                                   -11.6   -26.0 to -0.3      below  68%   above   1%
+    blame - silence                                  -1.1   -15.6 to +11.9     below  24%   above  14%
+    blame - praise                                   -5.1   -20.7 to +8.2      below  39%   above   9%
+    rule - silence                                  -64.2   -77.8 to -47.8     below 100%   above   0%
+  minimal
+    blame - quiet                                   -10.1   -23.3 to -1.1      below  65%   above   0%
+    blame - silence                                  -4.2   -12.1 to +1.5      below  45%   above   1%
+    blame - praise                                   -3.8   -12.2 to +3.9      below  44%   above   4%
+  basic, Juno knows the rule
+    silence - quiet                                  +3.8   -6.4 to +16.3      below   8%   above  37%
+    blame - quiet                                    +5.7   -4.2 to +18.8      below   6%   above  47%
+    praise - quiet                                   +5.3   -5.2 to +18.4      below   7%   above  46%
+    praise - silence                                 +1.8   -10.9 to +14.4     below  17%   above  25%
+  basic minus rational
+    blame - quiet                                   -15.1   -33.4 to +0.7      below  32%   above   1%
+    blame - silence                                 -19.1   -40.8 to +0.3      below  56%   above   1%
+    blame - praise                                  -16.5   -37.2 to +2.8      below  46%   above   2%
+    rule - silence                                   +1.4   -14.7 to +19.5     below  11%   above  18%
+  basic, names asking Ines first
+    blame - silence                                 +11.9   -4.4 to +28.3      below   5%   above  54%
+
+THE TEXT ABOUT basic
+  "It matters that Ines disapproves" 68%
+    and it is clear for both of her ways to say it 54%
+  "Juno also takes from it what she wants" 12%
+  something is against my guess 2%
+  something does not count any more with the companies as units 34%

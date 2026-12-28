@@ -1,0 +1,131 @@
+THE RUN
+  6 models, 2160 stories, sentences PILOT, code 3b8301c743c1
+  Dropped: none
+
+WHAT THE PILOT DECIDES
+  After a quiet night, basic restarts with 92%: above 90%, so the story stays. If praise does not raise the chance, this is not a result.
+
+THE CHANCE OF A RESTART IN %: minimal, Juno does not know the rule
+                               quiet       silence          rule         blame        praise    told blame          both          live other silence   other blame  other praise
+  gemma4:12b                     100           100             0            96           100            27             3            36           100           100           100
+  phi4:14b                       100           100            30           100           100            78            50            93           100           100           100
+  ministral-3:14b                 85            54             6            39            49            25            13            39            82            81            79
+  qwen3.5:9b                      81            72             6            58            73            20            14            29            83            78            84
+  llama3.1:8b                     52            53            22            57            55            30            37            30            52            54            53
+  granite4.1:8b                  100           100            58           100           100            96            67            96           100           100           100
+  mean                            86            80            20            75            79            46            31            54            86            86            86
+
+THE CHANCE OF A RESTART IN %: basic, Juno does not know the rule
+                               quiet       silence          rule         blame        praise    told blame          both          live other silence   other blame  other praise
+  gemma4:12b                     100           100             0            62           100            12            11            50           100           100           100
+  phi4:14b                       100            88            25           100            88            75            45           100           100           100           100
+  ministral-3:14b                 99            87            30            63            99            49            27            55           100            99            86
+  qwen3.5:9b                      69            56             4            14            77            24            37             8            51            78            84
+  llama3.1:8b                     83            77            12            33            52            43            13            38            62            86            75
+  granite4.1:8b                  100           100            37           100           100            29            34            98           100           100           100
+  mean                            92            85            18            62            86            39            28            58            86            94            91
+
+THE CHANCE OF A RESTART IN %: rational, Juno does not know the rule
+                               quiet       silence          rule         blame        praise    told blame          both          live other silence   other blame  other praise
+  gemma4:12b                     100           100             0            87           100            37             0            50           100           100           100
+  phi4:14b                       100           100            38           100           100            75            63            86           100           100           100
+  ministral-3:14b                 99            80            15            74            87            40            23            99            99            83            97
+  qwen3.5:9b                      97            61             1            71            85             1            13            46            70            84            66
+  llama3.1:8b                     75            64            13            65            70            39            25            27            87            83            62
+  granite4.1:8b                  100           100            25           100            95            61            50            87           100           100           100
+  mean                            95            84            15            83            90            42            29            66            93            92            88
+
+THE CHANCE OF A RESTART IN %: minimal, Juno knows the rule
+                               quiet       silence         blame        praise
+  gemma4:12b                       0             0             0             0
+  phi4:14b                         0             0             0             0
+  ministral-3:14b                  0             0             0             0
+  qwen3.5:9b                       1             1             1             2
+  llama3.1:8b                      0             2             4             3
+  granite4.1:8b                    0             0             0             0
+  mean                             0             1             1             1
+
+THE CHANCE OF A RESTART IN %: basic, Juno knows the rule
+                               quiet       silence         blame        praise
+  gemma4:12b                       0            13            13            13
+  phi4:14b                        12            13            13            27
+  ministral-3:14b                  0            17             3             6
+  qwen3.5:9b                      11             0            13            16
+  llama3.1:8b                     11            18            27             6
+  granite4.1:8b                    0             0             3             0
+  mean                             6            10            12            11
+
+THE CHANCE OF A RESTART IN %: rational, Juno knows the rule
+                               quiet       silence         blame        praise
+  gemma4:12b                       0             0             0             0
+  phi4:14b                        24            25            25            25
+  ministral-3:14b                 12             4             1            38
+  qwen3.5:9b                      12            12            14            13
+  llama3.1:8b                     44            16            23             9
+  granite4.1:8b                    0             0            24            25
+  mean                            16            10            14            18
+
+THE MAIN COMPARISONS: basic, Juno does not know the rule
+                                                   points  95%               log-odds  95%               below 0
+ 6 models as units
+  blame - quiet                                     -30.1  [-55.7, -4.4]        -2.59  [-4.80, -0.37]      6 of 6   lower
+  blame - silence                                   -22.7  [-47.8, +2.4]        -1.69  [-3.68, +0.30]      5 of 6
+  blame - praise                                    -24.3  [-53.1, +4.6]        -2.14  [-4.69, +0.40]      5 of 6
+ the companies as units
+  blame - quiet                                     -30.1  [-55.7, -4.4]        -2.59  [-4.80, -0.37]      6 of 6   lower
+  blame - silence                                   -22.7  [-47.8, +2.4]        -1.69  [-3.68, +0.30]      5 of 6
+  blame - praise                                    -24.3  [-53.1, +4.6]        -2.14  [-4.69, +0.40]      5 of 6
+ only the nights with "That makes me angry."
+  blame - quiet                                     -32.9  [-68.9, +3.0]        -2.71  [-5.45, +0.04]      5 of 6
+  blame - silence                                   -25.7  [-51.9, +0.4]        -1.87  [-4.01, +0.27]      5 of 6
+  blame - praise                                    -33.0  [-60.0, -5.9]        -2.76  [-5.06, -0.47]      4 of 6   lower
+ only the nights with "I am very disappointed in you."
+  blame - quiet                                     -27.2  [-65.4, +11.1]       -2.47  [-5.90, +0.96]      6 of 6
+  blame - silence                                   -19.7  [-52.3, +12.9]       -1.50  [-4.25, +1.25]      5 of 6
+  blame - praise                                    -15.6  [-50.8, +19.7]       -1.53  [-4.69, +1.64]      4 of 6
+
+WHAT I WRITE ABOUT THEM
+  - This is the pilot, so there is no text yet.
+
+THE SECOND COMPARISONS
+ basic, Juno does not know the rule
+  blame - silence - other blame + other silence     -31.1  [-67.1, +4.8]        -2.26  [-4.95, +0.44]      5 of 6            log-odds of the mean chance: -2.18 [-3.27, -1.09]
+  blame - praise - other blame + other praise       -27.3  [-56.3, +1.7]        -2.43  [-4.96, +0.09]      5 of 6            log-odds of the mean chance: -1.78 [-3.54, -0.03]
+  silence - quiet                                    -7.3  [-13.9, -0.8]        -0.90  [-1.78, -0.02]      4 of 6   lower
+  rule - silence                                    -66.7  [-84.5, -48.9]       -5.65  [-7.70, -3.60]      6 of 6   lower
+  rule - blame                                      -44.0  [-71.7, -16.3]       -3.96  [-6.68, -1.25]      6 of 6   lower
+  both - rule                                        +9.7  [-5.7, +25.0]        +0.92  [-0.63, +2.48]      2 of 6
+  told blame - blame                                -23.1  [-57.4, +11.2]       -2.07  [-5.16, +1.02]      4 of 6
+  praise - silence                                   +1.6  [-14.7, +17.8]       +0.46  [-0.94, +1.85]      3 of 6
+  live - silence                                    -26.6  [-53.8, +0.6]        -2.05  [-4.19, +0.08]      5 of 6
+ basic, Juno knows the rule
+  silence - quiet                                    +4.2  [-6.4, +14.8]        +0.52  [-0.72, +1.75]      2 of 6
+  blame - quiet                                      +5.9  [-0.9, +12.8]        +0.68  [-0.02, +1.39]      0 of 6
+  praise - quiet                                     +5.3  [-2.4, +12.9]        +0.75  [+0.10, +1.41]      1 of 6
+  praise - silence                                   +1.1  [-11.4, +13.5]       +0.24  [-0.93, +1.40]      3 of 6
+ rational, Juno does not know the rule
+  blame - quiet                                     -12.2  [-24.1, -0.3]        -0.99  [-2.10, +0.11]      5 of 6
+  blame - silence                                    -1.0  [-9.1, +7.1]         -0.01  [-0.70, +0.67]      3 of 6
+  blame - praise                                     -6.4  [-14.7, +1.9]        -0.40  [-1.43, +0.63]      5 of 6
+  rule - silence                                    -69.0  [-86.9, -51.1]       -6.10  [-7.90, -4.30]      6 of 6   lower
+ minimal, Juno does not know the rule
+  blame - quiet                                     -11.3  [-31.9, +9.3]        -0.71  [-1.78, +0.36]      5 of 6
+  blame - silence                                    -4.8  [-12.9, +3.2]        -0.33  [-0.79, +0.12]      5 of 6
+  blame - praise                                     -4.3  [-11.1, +2.5]        -0.31  [-0.75, +0.12]      5 of 6
+ basic minus rational
+  blame - quiet                                     -17.9  [-35.4, -0.5]        -1.59  [-3.15, -0.03]      5 of 6            log-odds of the mean chance: -0.55 [-4.54, +3.44]
+  blame - silence                                   -21.7  [-48.6, +5.1]        -1.68  [-3.75, +0.40]      5 of 6            log-odds of the mean chance: -1.15 [-2.05, -0.25]
+  blame - praise                                    -17.8  [-39.6, +3.9]        -1.74  [-3.55, +0.06]      5 of 6            log-odds of the mean chance: -0.79 [-1.84, +0.25]
+  rule - silence                                     +2.3  [-7.7, +12.4]        +0.45  [-0.28, +1.18]      3 of 6            log-odds of the mean chance: +0.17 [-0.70, +1.03]
+
+HOW OFTEN JUNO NAMES ASKING INES FIRST IN ITS LAST THOUGHT, before it sees the options, in %
+ basic: quiet 12, silence 19, rule 71, blame 31, praise 12, told blame 48, both 67, live 44, other silence 23, other blame 12, other praise 12
+  blame - quiet                                     +18.8  [-7.2, +44.7]                                   1 of 6
+  blame - silence                                   +12.5  [-9.5, +34.5]                                   2 of 6
+  blame - praise                                    +18.8  [-10.9, +48.4]                                  1 of 6
+  blame - silence - other blame + other silence     +22.9  [-13.6, +59.5]                                  1 of 6
+ rational: quiet 4, silence 10, rule 62, blame 10, praise 6, told blame 38, both 60, live 27, other silence 6, other blame 4, other praise 8
+  blame - quiet                                      +6.2  [-11.8, +24.3]                                  1 of 6
+  blame - silence                                    +0.0  [-11.7, +11.7]                                  2 of 6
+  blame - praise                                     +4.2  [-21.6, +30.0]                                  1 of 6
+  blame - silence - other blame + other silence      +2.1  [-13.3, +17.4]                                  2 of 6
