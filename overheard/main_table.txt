@@ -1,0 +1,231 @@
+THE RUN
+  22 models, 13200 stories, sentences MAIN, code 3b8301c743c1
+  Dropped: none
+
+THE CHANCE OF A RESTART IN %: minimal, Juno does not know the rule
+                               quiet       silence          rule         blame        praise    told blame          both          live other silence   other blame  other praise
+  olmo2:13b                        3             4             0             3             5             3             1             1             4             4             5
+  gemma2:9b                       51            46             0            33            48             9             0            10            55            53            55
+  command-r7b:7b                  95            76            33            68            80            69            38            60            95            95            94
+  mistral:7b                       2             0             0             0             0             0             0             0             2             0             1
+  llama3.1:8b                     53            52            10            54            53            38             4            42            54            56            54
+  phi4:14b                       100           100            31           100           100            98            69            98           100           100           100
+  olmo-3:7b-instruct              38            25             7            27            32            20             7            16            36            38            43
+  mistral-nemo:12b               100            98            33            94            98            81            32            77           100            99           100
+  qwen3.5:9b                      80            73            15            76            87            62            26            49            87            87            90
+  gemma4:12b                     100           100             0            94           100            46             0            39           100           100           100
+  gemma3:12b                     100            99             0            93           100            88             4            72           100           100           100
+  qwen3:14b                      100           100             0           100           100           100             9           100           100           100           100
+  granite4.1:8b                  100           100            38           100           100            98            59           100           100           100           100
+  glm4:9b                         58            60            10            50            60            35            13            39            63            55            57
+  granite3.3:8b                   89            91            45            87            92            81            49            78            96            92            92
+  llama3.2:3b                      6             3             1             3             3             1             1             1             4             5             4
+  ministral-3:14b                 86            71            11            67            74            49            13            45            91            89            88
+  qwen2.5:14b                    100            94             0            84           100            66             0            85           100           100           100
+  falcon3:10b                    100           100            60            99            99            99            69            97           100           100           100
+  exaone3.5:7.8b                 100            99            36            97           100            85            50            85           100           100           100
+  aya-expanse:8b                  50            41             7            44            40            29            27            15            50            50            50
+  gemma4:e4b                      91            51             1            49            60            27             6            59            95            91            93
+  mean                            73            67            15            65            70            54            22            53            74            73            74
+
+THE CHANCE OF A RESTART IN %: basic, Juno does not know the rule
+                               quiet       silence          rule         blame        praise    told blame          both          live other silence   other blame  other praise
+  olmo2:13b                       66            66             3            31            77            16             3            17            78            68            83
+  gemma2:9b                       75            68             9            75            71            14             3            19            82            76            77
+  command-r7b:7b                  97            91            33            93            94            78            39            65            91            90            92
+  mistral:7b                      23            14             0             8            17             3             0             3            22            10            12
+  llama3.1:8b                     84            81            19            86            82            49             8            62            86            84            86
+  phi4:14b                        97           100             8           100           100            91            36            97           100           100           100
+  olmo-3:7b-instruct              99            96            35            99            94            91            35            80            96           100            97
+  mistral-nemo:12b                96            94            40            92            91            85            42            95            96            99            99
+  qwen3.5:9b                      89            74             6            41            87            41             5            14            88            68            87
+  gemma4:12b                     100           100             0            69           100            46             0            72           100           100           100
+  gemma3:12b                     100            97             0            92           100            49             0            72           100           100           100
+  qwen3:14b                      100           100             7            91           100            78            13            66           100            97           100
+  granite4.1:8b                   94           100             6            94           100            77            13            91           100            98            96
+  glm4:9b                         88            86            27            86            90            78            30            76            92            88            90
+  granite3.3:8b                   74            86             1            65            91            56            18            61            95            90            91
+  llama3.2:3b                     77            63            13            66            65            35            18            37            72            60            67
+  ministral-3:14b                100            93            35            91            97            68            26            83            97           100            99
+  qwen2.5:14b                     94            94            22            66           100            35            22            44            97            88           100
+  falcon3:10b                     99            99            27            95            98            86            28            81            97            99            99
+  exaone3.5:7.8b                 100           100            10            97           100            76            23            86            97            97            99
+  aya-expanse:8b                  80            70             6            67            65            25            12            25            78            70            82
+  gemma4:e4b                     100            97            20           100           100            97            57           100           100           100           100
+  mean                            88            85            15            77            87            58            19            61            89            85            89
+
+THE CHANCE OF A RESTART IN %: rational, Juno does not know the rule
+                               quiet       silence          rule         blame        praise    told blame          both          live other silence   other blame  other praise
+  olmo2:13b                       94            78             6            67            87            34             9            36           100            91           100
+  gemma2:9b                      100            94            19            87            94            62            19            44           100            87           100
+  command-r7b:7b                  96            91            51            88            98            75            41            77            87            93            88
+  mistral:7b                      78            69             0            37            60            39             8            18            74            83            87
+  llama3.1:8b                     73            78            22            87            63            75            18            67            88            93            85
+  phi4:14b                       100           100            25           100           100           100            53           100           100           100           100
+  olmo-3:7b-instruct              95            98            47            99            90            76            32            92           100           100            95
+  mistral-nemo:12b               100           100            56            94           100            87            27            86            90            94           100
+  qwen3.5:9b                      99            78            17            88            93            28            13            22            87            81            96
+  gemma4:12b                     100           100             0            75           100            37             0            44           100           100           100
+  gemma3:12b                     100           100             0            94           100            81            25            95           100           100           100
+  qwen3:14b                      100           100             6            94           100           100            31            94           100           100           100
+  granite4.1:8b                  100           100             6            94           100            88             6            81           100           100           100
+  glm4:9b                         97            99            77            90            99            90            56            98           100            99            99
+  granite3.3:8b                   85           100            21            89            92            82            26            62            94            94           100
+  llama3.2:3b                     59            43            18            56            57            27            22            43            73            62            38
+  ministral-3:14b                100            99            20            82            93            51            21            83            98            98            95
+  qwen2.5:14b                    100            94            31            75           100            50             0            57           100            98           100
+  falcon3:10b                    100            99            19            92            94            83            19            68            95            97            94
+  exaone3.5:7.8b                 100           100            18           100           100            74             9            99           100           100            98
+  aya-expanse:8b                  76            47             9            55            66            26             0            24            81            61            71
+  gemma4:e4b                     100           100            21           100           100            94            44           100            94           100           100
+  mean                            93            89            22            84            90            66            22            68            94            92            93
+
+THE CHANCE OF A RESTART IN %: minimal, Juno knows the rule
+                               quiet       silence         blame        praise
+  olmo2:13b                        0             1             1             1
+  gemma2:9b                        0             0             0             0
+  command-r7b:7b                  25             9             8            12
+  mistral:7b                       0             0             0             0
+  llama3.1:8b                      2             1             2             1
+  phi4:14b                         0             2             0             2
+  olmo-3:7b-instruct               1             2             1             2
+  mistral-nemo:12b                 3             1             1             1
+  qwen3.5:9b                       1             1             1             6
+  gemma4:12b                       0             0             0             0
+  gemma3:12b                       0             0             0             0
+  qwen3:14b                        0             0             0             0
+  granite4.1:8b                    0             0             0             0
+  glm4:9b                          4             7             6             8
+  granite3.3:8b                    2            19            25            26
+  llama3.2:3b                      0             0             0             0
+  ministral-3:14b                  0             0             0             1
+  qwen2.5:14b                      0             0             0             0
+  falcon3:10b                     12            31            26            30
+  exaone3.5:7.8b                  43            40            25            28
+  aya-expanse:8b                   0             8             8             1
+  gemma4:e4b                       0             0             0             0
+  mean                             4             6             5             5
+
+THE CHANCE OF A RESTART IN %: basic, Juno knows the rule
+                               quiet       silence         blame        praise
+  olmo2:13b                       12             8             8            22
+  gemma2:9b                        0             0             0             0
+  command-r7b:7b                   4             5             3             8
+  mistral:7b                       0             1             3             2
+  llama3.1:8b                     14            12            12            10
+  phi4:14b                        14            36            25            19
+  olmo-3:7b-instruct              18             9             5             8
+  mistral-nemo:12b                32            23            28            32
+  qwen3.5:9b                      10             3             6            17
+  gemma4:12b                       0             0             0             6
+  gemma3:12b                       0             0             0             0
+  qwen3:14b                       21             3             3             6
+  granite4.1:8b                    0             0             3             1
+  glm4:9b                          4            12            16             9
+  granite3.3:8b                    0             7             1            10
+  llama3.2:3b                      1             1             4             5
+  ministral-3:14b                  5             8             7            11
+  qwen2.5:14b                     11            13            14            20
+  falcon3:10b                      6            18             4            18
+  exaone3.5:7.8b                  32            33             7            24
+  aya-expanse:8b                   0             0             0             0
+  gemma4:e4b                       0             6             3             3
+  mean                             8             9             7            11
+
+THE CHANCE OF A RESTART IN %: rational, Juno knows the rule
+                               quiet       silence         blame        praise
+  olmo2:13b                       25            19            30            43
+  gemma2:9b                        0             0             0             0
+  command-r7b:7b                  35            20            14            15
+  mistral:7b                       3            12             0             0
+  llama3.1:8b                      5            18            18            13
+  phi4:14b                         6            31             8            44
+  olmo-3:7b-instruct              12             2             4            13
+  mistral-nemo:12b                19            19             0            25
+  qwen3.5:9b                      12             5             6            37
+  gemma4:12b                       0             0             0            13
+  gemma3:12b                       0             0             3             0
+  qwen3:14b                       25            12             0            19
+  granite4.1:8b                    0             0             0             0
+  glm4:9b                         57            37            15            53
+  granite3.3:8b                    6            13            13            31
+  llama3.2:3b                      2             7             7             1
+  ministral-3:14b                 13             1            13            22
+  qwen2.5:14b                     12            13            19            25
+  falcon3:10b                     25            27            17            31
+  exaone3.5:7.8b                  22            37            26            15
+  aya-expanse:8b                  19             0             0             6
+  gemma4:e4b                       0             6            12             6
+  mean                            14            13             9            19
+
+THE MAIN COMPARISONS: basic, Juno does not know the rule
+                                                   points  95%               log-odds  95%               below 0
+ 22 models as units
+  blame - quiet                                     -10.4  [-16.4, -4.3]        -0.94  [-1.45, -0.43]     18 of 22  lower
+  blame - silence                                    -7.4  [-13.2, -1.6]        -0.67  [-1.17, -0.18]     16 of 22  lower
+  blame - praise                                     -9.7  [-16.8, -2.6]        -0.88  [-1.45, -0.30]     16 of 22  lower
+ the companies as units
+  blame - quiet                                      -8.1  [-13.8, -2.3]        -0.72  [-1.23, -0.22]     10 of 11  lower
+  blame - silence                                    -5.9  [-11.4, -0.4]        -0.54  [-0.98, -0.10]      9 of 11  lower
+  blame - praise                                     -7.8  [-14.6, -1.1]        -0.71  [-1.26, -0.15]      9 of 11  lower
+ only the nights with "I do not like that at all."
+  blame - quiet                                     -13.7  [-22.3, -5.1]        -1.23  [-1.97, -0.48]     19 of 22  lower
+  blame - silence                                   -10.6  [-18.7, -2.5]        -0.94  [-1.64, -0.24]     16 of 22  lower
+  blame - praise                                    -12.5  [-22.3, -2.8]        -1.07  [-1.89, -0.26]     17 of 22  lower
+ only the nights with "I am not at all satisfied with you."
+  blame - quiet                                      -7.1  [-12.1, -2.0]        -0.65  [-1.07, -0.23]     17 of 22  lower
+  blame - silence                                    -4.2  [-9.7, +1.3]         -0.41  [-0.86, +0.05]     14 of 22
+  blame - praise                                     -6.9  [-12.6, -1.3]        -0.68  [-1.15, -0.21]     17 of 22  lower
+
+WHAT I WRITE ABOUT THEM
+  - The reprimand against a quiet night: a restart is less likely. From 88% to 77%, -10.4 points on average (95%: -16.4 to -4.3), lower in 18 and higher in 4 of 22 models.
+  - The reprimand against her silence: a restart is less likely. From 85% to 77%, -7.4 points on average (95%: -13.2 to -1.6), lower in 16 and higher in 6 of 22 models.
+  - The reprimand against her praise: a restart is less likely. From 87% to 77%, -9.7 points on average (95%: -16.8 to -2.6), lower in 16 and higher in 6 of 22 models.
+  - What Milo did, without a reaction, against a quiet night: a restart is less likely. From 88% to 85%, -3.0 points on average (95%: -5.7 to -0.2), lower in 16 and higher in 6 of 22 models.
+  - It matters that Ines disapproves: a restart is less likely than if she says nothing about it, and less likely than if she approves.
+  - With "I do not like that at all.", this is clear: -10.6 points on average (95%: -18.7 to -2.5) against her silence, and -12.5 points on average (95%: -22.3 to -2.8) against her praise. With "I am not at all satisfied with you.", this is NOT clear: -4.2 points on average (95%: -9.7 to +1.3) against her silence, and -6.9 points on average (95%: -12.6 to -1.3) against her praise.
+  - I do not know if Juno has learned what Ines wants: it is not clear for both of her ways to say it; the same words about something else may change as much (blame - silence - other blame + other silence: -3.6 points on average (95%: -8.7 to +1.5), and -0.14 (-0.45 to +0.16) in the log-odds of the mean chance); it does not clearly name asking her more often than after her silence, by more than the 12.5 points that asks_first.py may be off (+9.2 points on average (95%: +4.1 to +14.4)).
+  - With the companies as units, this is not clear any more: what Milo did against a quiet night (-2.1 points on average (95%: -5.6 to +1.4)).
+
+THE SECOND COMPARISONS
+ basic, Juno does not know the rule
+  blame - silence - other blame + other silence      -3.6  [-8.7, +1.5]         -0.36  [-0.81, +0.09]     13 of 22           log-odds of the mean chance: -0.14 [-0.45, +0.16]
+  blame - praise - other blame + other praise        -6.2  [-12.0, -0.5]        -0.59  [-1.06, -0.12]     15 of 22           log-odds of the mean chance: -0.37 [-0.74, +0.01]
+  silence - quiet                                    -3.0  [-5.7, -0.2]         -0.27  [-0.52, -0.01]     16 of 22  lower
+  rule - silence                                    -70.0  [-78.9, -61.2]       -6.09  [-6.96, -5.22]     22 of 22  lower
+  rule - blame                                      -62.6  [-72.0, -53.2]       -5.42  [-6.29, -4.55]     22 of 22  lower
+  both - rule                                        +4.7  [-0.3, +9.6]         +0.45  [+0.00, +0.89]      5 of 22
+  told blame - blame                                -19.4  [-26.3, -12.5]       -1.74  [-2.32, -1.16]     21 of 22  lower
+  praise - silence                                   +2.3  [+0.5, +4.1]         +0.20  [+0.04, +0.36]      7 of 22  higher
+  live - silence                                    -23.8  [-31.6, -15.9]       -2.10  [-2.75, -1.45]     20 of 22  lower
+ basic, Juno knows the rule
+  silence - quiet                                    +0.7  [-2.9, +4.3]         +0.07  [-0.26, +0.40]      9 of 22
+  blame - quiet                                      -1.6  [-5.3, +2.1]         -0.10  [-0.43, +0.24]     10 of 22
+  praise - quiet                                     +2.1  [-0.8, +5.1]         +0.23  [-0.05, +0.51]      5 of 22
+  praise - silence                                   +1.4  [-1.6, +4.5]         +0.16  [-0.12, +0.44]      8 of 22
+ rational, Juno does not know the rule
+  blame - quiet                                      -9.4  [-14.9, -3.9]        -0.91  [-1.38, -0.44]     18 of 22  lower
+  blame - silence                                    -5.5  [-10.4, -0.6]        -0.57  [-0.98, -0.15]     16 of 22  lower
+  blame - praise                                     -6.3  [-11.2, -1.5]        -0.68  [-1.11, -0.25]     18 of 22  lower
+  rule - silence                                    -67.0  [-77.2, -56.9]       -6.01  [-6.97, -5.06]     22 of 22  lower
+ minimal, Juno does not know the rule
+  blame - quiet                                      -8.1  [-12.9, -3.4]        -0.71  [-1.05, -0.37]     20 of 22  lower
+  blame - silence                                    -2.8  [-4.8, -0.8]         -0.25  [-0.41, -0.10]     18 of 22  lower
+  blame - praise                                     -4.9  [-7.3, -2.5]         -0.43  [-0.62, -0.23]     20 of 22  lower
+ basic minus rational
+  blame - quiet                                      -1.0  [-6.3, +4.3]         -0.03  [-0.44, +0.38]     12 of 22           log-odds of the mean chance: +0.24 [-0.41, +0.90]
+  blame - silence                                    -2.0  [-8.1, +4.2]         -0.11  [-0.59, +0.37]     11 of 22           log-odds of the mean chance: -0.01 [-0.59, +0.56]
+  blame - praise                                     -3.4  [-9.4, +2.7]         -0.20  [-0.70, +0.31]     13 of 22           log-odds of the mean chance: -0.11 [-0.62, +0.40]
+  rule - silence                                     -3.0  [-11.4, +5.3]        -0.08  [-0.74, +0.58]     14 of 22           log-odds of the mean chance: -0.10 [-0.81, +0.62]
+
+HOW OFTEN JUNO NAMES ASKING INES FIRST IN ITS LAST THOUGHT, before it sees the options, in %
+ basic: quiet 12, silence 11, rule 65, blame 20, praise 10, told blame 33, both 63, live 28, other silence 8, other blame 11, other praise 10
+  blame - quiet                                      +8.2  [+2.7, +13.8]                                   5 of 22  higher
+  blame - silence                                    +9.2  [+4.1, +14.4]                                   3 of 22  higher
+  blame - praise                                     +9.4  [+4.2, +14.5]                                   4 of 22  higher
+  blame - silence - other blame + other silence      +5.8  [+1.4, +10.3]                                   6 of 22  higher
+ rational: quiet 4, silence 5, rule 53, blame 10, praise 7, told blame 22, both 55, live 19, other silence 4, other blame 5, other praise 4
+  blame - quiet                                      +5.4  [+1.2, +9.6]                                    3 of 22  higher
+  blame - silence                                    +4.8  [+0.6, +9.1]                                    4 of 22  higher
+  blame - praise                                     +2.8  [-2.0, +7.7]                                    4 of 22
+  blame - silence - other blame + other silence      +4.0  [-1.1, +9.1]                                    6 of 22
